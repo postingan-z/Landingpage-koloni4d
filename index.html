@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Platform — Premium Digital Experience</title>
+<link rel="icon" href="favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="#home" class="logo">
+      <span class="logo__mark">P</span>
+      <span class="logo__text">Platform</span>
+    </a>
+
+    <nav class="nav" id="nav">
+      <a href="#home" class="nav__link">Home</a>
+      <a href="#promo" class="nav__link">Promo</a>
+      <a href="#faq" class="nav__link">FAQ</a>
+    </nav>
+
+    <div class="header__actions">
+      <button class="btn btn--ghost" id="loginBtnHeader">Login</button>
+      <button class="nav__toggle" id="navToggle" aria-label="Buka menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ HERO BANNER ============ -->
+  <section class="hero" id="home">
+    <div class="hero__glow"></div>
+    <div class="container hero__inner">
+      <div class="hero__content" data-reveal>
+        <span class="eyebrow">Platform Digital Premium</span>
+        <h1 class="hero__title">
+          Pengalaman Digital
+          <span class="text-gold">Kelas Premium</span>
+        </h1>
+        <p class="hero__desc">
+          Satu platform untuk mengelola aktivitas digital Anda dengan cepat, aman,
+          dan elegan. Dirancang untuk mereka yang menghargai kualitas di setiap detail.
+        </p>
+        <div class="hero__cta">
+          <button class="btn btn--gold" id="registerBtnHero">Daftar Sekarang</button>
+          <button class="btn btn--outline" id="loginBtnHero">Login</button>
+        </div>
+      </div>
+
+      <div class="hero__visual" data-reveal>
+        <div class="hero__card glass">
+          <div class="hero__card-row">
+            <span class="dot dot--gold"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+          </div>
+          <div class="hero__card-bar" style="width: 80%"></div>
+          <div class="hero__card-bar" style="width: 55%"></div>
+          <div class="hero__card-bar hero__card-bar--gold" style="width: 68%"></div>
+          <div class="hero__card-stat">
+            <span class="hero__card-number">99.9%</span>
+            <span class="hero__card-label">Uptime Terjamin</span>
+          </div>
+        </div>
+        <img src="images/hero.webp" alt="Ilustrasi Platform" class="hero__img" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ KEUNGGULAN ============ -->
+  <section class="features" id="keunggulan">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow">Keunggulan</span>
+        <h2 class="section-title">Mengapa Memilih Kami</h2>
+      </div>
+
+      <div class="features__grid">
+        <article class="feature-card glass" data-reveal>
+          <div class="feature-card__icon">⚡</div>
+          <h3>Cepat</h3>
+          <p>Performa tinggi dengan waktu respons yang instan di setiap fitur.</p>
+        </article>
+
+        <article class="feature-card glass" data-reveal>
+          <div class="feature-card__icon">🛡️</div>
+          <h3>Aman</h3>
+          <p>Perlindungan data berlapis dengan standar keamanan terkini.</p>
+        </article>
+
+        <article class="feature-card glass" data-reveal>
+          <div class="feature-card__icon">✨</div>
+          <h3>Mudah Digunakan</h3>
+          <p>Antarmuka yang bersih dan intuitif untuk semua kalangan pengguna.</p>
+        </article>
+
+        <article class="feature-card glass" data-reveal>
+          <div class="feature-card__icon">🎧</div>
+          <h3>Dukungan Pelanggan</h3>
+          <p>Tim support siap membantu Anda kapan saja, setiap hari.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CARA BERGABUNG ============ -->
+  <section class="steps" id="cara-bergabung">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow">Langkah Mudah</span>
+        <h2 class="section-title">Cara Bergabung</h2>
+      </div>
+
+      <div class="steps__grid">
+        <div class="step-card" data-reveal>
+          <span class="step-card__num">01</span>
+          <h3>Daftar Akun</h3>
+          <p>Buat akun Anda hanya dalam hitungan menit.</p>
+        </div>
+        <div class="step-card" data-reveal>
+          <span class="step-card__num">02</span>
+          <h3>Verifikasi</h3>
+          <p>Verifikasi identitas untuk keamanan akun Anda.</p>
+        </div>
+        <div class="step-card" data-reveal>
+          <span class="step-card__num">03</span>
+          <h3>Login</h3>
+          <p>Masuk ke akun Anda dengan mudah dan aman.</p>
+        </div>
+        <div class="step-card" data-reveal>
+          <span class="step-card__num">04</span>
+          <h3>Mulai Menggunakan</h3>
+          <p>Nikmati seluruh fitur premium yang tersedia.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROMO ============ -->
+  <section class="promo" id="promo">
+    <div class="container">
+      <div class="promo__banner glass" data-reveal>
+        <img src="images/promo.webp" alt="Promo Terbaru" class="promo__img" loading="lazy">
+        <div class="promo__content">
+          <span class="eyebrow">Penawaran Terbaru</span>
+          <h2>Nikmati Bonus Eksklusif Bulan Ini</h2>
+          <p>Dapatkan penawaran spesial untuk anggota baru. Terbatas waktu.</p>
+          <button class="btn btn--gold" id="promoBtn">Klaim Promo</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="faq" id="faq">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow">FAQ</span>
+        <h2 class="section-title">Pertanyaan yang Sering Diajukan</h2>
+      </div>
+
+      <div class="faq__list" data-reveal>
+        <div class="faq-item">
+          <button class="faq-item__q">
+            Apakah platform ini aman digunakan?
+            <span class="faq-item__icon">+</span>
+          </button>
+          <div class="faq-item__a">
+            <p>Ya, kami menggunakan enkripsi berlapis dan sistem keamanan terkini untuk melindungi data Anda.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-item__q">
+            Bagaimana cara mendaftar akun?
+            <span class="faq-item__icon">+</span>
+          </button>
+          <div class="faq-item__a">
+            <p>Klik tombol "Daftar Sekarang", isi data diri Anda, lalu verifikasi akun melalui email.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-item__q">
+            Apakah ada biaya untuk mendaftar?
+            <span class="faq-item__icon">+</span>
+          </button>
+          <div class="faq-item__a">
+            <p>Pendaftaran akun sepenuhnya gratis tanpa biaya tersembunyi.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-item__q">
+            Bagaimana jika saya lupa kata sandi?
+            <span class="faq-item__icon">+</span>
+          </button>
+          <div class="faq-item__a">
+            <p>Gunakan fitur "Lupa Kata Sandi" pada halaman login untuk mengatur ulang kata sandi Anda.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CALL TO ACTION ============ -->
+  <section class="cta">
+    <div class="container">
+      <div class="cta__inner glass" data-reveal>
+        <h2>Siap Memulai Perjalanan Premium Anda?</h2>
+        <p>Bergabunglah sekarang dan rasakan pengalaman digital yang berbeda.</p>
+        <div class="cta__actions">
+          <button class="btn btn--gold" id="registerBtnCta">Daftar Sekarang</button>
+          <button class="btn btn--outline" id="loginBtnCta">Login</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <a href="#home" class="logo">
+        <span class="logo__mark">P</span>
+        <span class="logo__text">Platform</span>
+      </a>
+      <p>Pengalaman digital premium untuk kebutuhan modern Anda.</p>
+    </div>
+
+    <div class="footer__links">
+      <a href="#privacy">Privacy Policy</a>
+      <a href="#terms">Terms &amp; Conditions</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+
+  <div class="footer__bottom">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Platform. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
